@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "institute-portal": {
+      "command": "<PROJECT_DIR>\.venv\Scripts\python.exe",
+      "args": ["<PROJECT_DIR>\institute_mcp.py"]
+    },
+    "job-portal": {
+      "command": "<PROJECT_DIR>\.venv\Scripts\python.exe",
+      "args": ["<PROJECT_DIR>\job_portal_mcp.py"]
+    }
+  }
+}
